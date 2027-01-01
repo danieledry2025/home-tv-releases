@@ -1,0 +1,1659 @@
+{
+ "categories": [
+  [
+   "paintings",
+   "ציורים"
+  ],
+  [
+   "landscapes",
+   "נופים"
+  ],
+  [
+   "sea",
+   "ים וחופים"
+  ],
+  [
+   "mountains",
+   "הרים"
+  ],
+  [
+   "forest",
+   "יער ומים"
+  ],
+  [
+   "desert",
+   "מדבר"
+  ],
+  [
+   "sky",
+   "שמיים ושקיעות"
+  ],
+  [
+   "space",
+   "חלל"
+  ],
+  [
+   "city",
+   "ערים"
+  ],
+  [
+   "israel",
+   "ישראל"
+  ],
+  [
+   "japan",
+   "יפן"
+  ],
+  [
+   "animals",
+   "חיות"
+  ],
+  [
+   "flowers",
+   "פרחים"
+  ],
+  [
+   "underwater",
+   "מתחת למים"
+  ],
+  [
+   "architecture",
+   "אדריכלות"
+  ]
+ ],
+ "pictures": [
+  {
+   "id": "sea201347277",
+   "cat": "sea",
+   "title": "חוף פראי בצפון גרמניה",
+   "by": "צילום: Radomianin · CC BY-SA 4.0",
+   "sha": "7de11014d7be89633169ae9b7e26e9c3f45506559636d6b43230edfaaa926921",
+   "tsha": "8e80ed96fa54d3231545ab84b17df45f4a8bbeb8fd3570576cca2d4fe9414c0d",
+   "page": "https://commons.wikimedia.org/?curid=201347277"
+  },
+  {
+   "id": "mountains79927341",
+   "cat": "mountains",
+   "title": "שעת זהב באגם אייזק, קנדה",
+   "by": "צילום: Trougnouf · CC BY 4.0",
+   "sha": "5ff74796303805bb1aa9ad1b865215e3d56076726079abad432f6f28f393462b",
+   "tsha": "a44301044a2cae6b04ae36bfb9027007aabc5be3d8705bb649624004a952abb3",
+   "page": "https://commons.wikimedia.org/?curid=79927341"
+  },
+  {
+   "id": "forest72815796",
+   "cat": "forest",
+   "title": "אור ביער, פולין",
+   "by": "צילום: Pudelek · CC BY 3.0",
+   "sha": "8c372c35c2e3f392fce209b58c582fbf3f8b5b818f3d37d00b0a981f0ed87e52",
+   "tsha": "b965245a1a9a2e0a7cfd4455afd8614c7347691abb17db2a89e2e4553c110f5f",
+   "page": "https://commons.wikimedia.org/?curid=72815796"
+  },
+  {
+   "id": "desert180929006",
+   "cat": "desert",
+   "title": "שקיעה במדבר נמיב",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "3412e35d933e517c83c921bf9b94b21e6f11e2a71aecf7f25923cdec82826edd",
+   "tsha": "d4efdeb2385f35fa6b64292b0b87391ca3a4a00b7286149a78fc75a74b586abe",
+   "page": "https://commons.wikimedia.org/?curid=180929006"
+  },
+  {
+   "id": "space60814777",
+   "cat": "space",
+   "title": "גלקסיה NGC 6744",
+   "by": "צילום: Judy Schmidt · CC BY 2.0",
+   "sha": "147d90d1ea6cb93c4dcecc6a147ba3d62fce062266c44306454d70364a776bbc",
+   "tsha": "d09477ea333e1dc41bdda1b203dc7103b1eaa63c1aa2e970ecd52fe7c8b81f10",
+   "page": "https://commons.wikimedia.org/?curid=60814777"
+  },
+  {
+   "id": "city85108488",
+   "cat": "city",
+   "title": "מפרשית בהונג קונג",
+   "by": "צילום: Arne Müseler · CC BY-SA 3.0 de",
+   "sha": "c6fbe3dac8c70a061f589055e2fa6c30e59240eece801f4e5395bea4f63a445e",
+   "tsha": "a0660d242dc3c27f3b5493d85cd7ac0a853d7c2abbee8a8b51ef5578cf1f1fa1",
+   "page": "https://commons.wikimedia.org/?curid=85108488"
+  },
+  {
+   "id": "animals166392509",
+   "cat": "animals",
+   "title": "טיגריס סיבירי",
+   "by": "צילום: Tuxyso · CC BY-SA 4.0",
+   "sha": "23b2fe597231039b8a725a0a037d67a4c01027e20c45c5306e27275b8afffb1b",
+   "tsha": "6fb428f67e763cad656a1208a5fcb3bd25ea04bb3adfe4eef61ca758f2d3dae9",
+   "page": "https://commons.wikimedia.org/?curid=166392509"
+  },
+  {
+   "id": "flowers168433947",
+   "cat": "flowers",
+   "title": "צבעונים",
+   "by": "צילום: Roman Eisele · CC BY-SA 4.0",
+   "sha": "03f4884f82eb54ea0985949ff838a77dca066976f65f6439308eaca6f339ef93",
+   "tsha": "accaa911973f37c838ef56e984b87497f18e70ea768b63fa9d7e996c8cac587f",
+   "page": "https://commons.wikimedia.org/?curid=168433947"
+  },
+  {
+   "id": "architecture93170563",
+   "cat": "architecture",
+   "title": "בית בורוג׳רדי, איראן",
+   "by": "צילום: Amir Pashaei · CC BY-SA 4.0",
+   "sha": "34d69d0640e1fd672abbd3da249a6221edcb77bea9a5b18b5d921b2aa125e2af",
+   "tsha": "33fd9397de3401d26c74cc55c6a3d50d947e5cdbe2359e724f2c4bd774bd1ac2",
+   "page": "https://commons.wikimedia.org/?curid=93170563"
+  },
+  {
+   "id": "israel94978514",
+   "cat": "israel",
+   "title": "גלישת עננים, מכתש רמון",
+   "by": "צילום: Giladtop · CC BY-SA 4.0",
+   "sha": "c7d29ff129553c1c4a1c93e3d6209f43a846b54fd47a924de4cb138de865494d",
+   "tsha": "922d0550284bc2d1dc6ade3e8985638551388a4a78aa2e88688837effa6ea69f",
+   "page": "https://commons.wikimedia.org/?curid=94978514"
+  },
+  {
+   "id": "japan164228977",
+   "cat": "japan",
+   "title": "הר פוג׳י בשקיעה",
+   "by": "צילום: Romain Guy · CC0",
+   "sha": "a1ccccf9bbafca2eac14e5700047a0ac903101dc99ff8cf07ce105b51a67685b",
+   "tsha": "44e427f4494731726f2264acf3358cdb634ddb681c933c7592d6101f3614662a",
+   "page": "https://commons.wikimedia.org/?curid=164228977"
+  },
+  {
+   "id": "sky79271455",
+   "cat": "sky",
+   "title": "שחר מעל העננים, קרים",
+   "by": "צילום: Dmytro Balkhovitin · CC BY-SA 4.0",
+   "sha": "9feb565e4c68e710379cfbb6ce26aca71e7cd647b2ed6388e02e726d27e31183",
+   "tsha": "a37c530ce777298d023531e4d0212bf7f32c0fb9379cb004923bd0eeccced5c8",
+   "page": "https://commons.wikimedia.org/?curid=79271455"
+  },
+  {
+   "id": "underwater194822071",
+   "cat": "underwater",
+   "title": "מדוזת ירח, בליז",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "39c4d1dfa843ed197cf79bbc2659749e8f5baf787132591520e12b1ffcedb058",
+   "tsha": "254b9902c67019eadc70d63cb071eab0b1b6979a2797518306a8611023514c9c",
+   "page": "https://commons.wikimedia.org/?curid=194822071"
+  },
+  {
+   "id": "sea180998238",
+   "cat": "sea",
+   "title": "גלים במדיירה",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "dcb5a4d9f98b2e9a9b9faf4c1cc0f404cea7c8c6a4dc95eb242901b9ec73dc8d",
+   "tsha": "7bcb52ccc935888a777270c6437a1eaee659630287a08260866a360848f0b839",
+   "page": "https://commons.wikimedia.org/?curid=180998238"
+  },
+  {
+   "id": "mountains190872796",
+   "cat": "mountains",
+   "title": "אגם בהימלאיה, נפאל",
+   "by": "צילום: Sunuwargr · CC BY-SA 4.0",
+   "sha": "be9c87f42eed46cb1d2a43f6fc6ea62b2da54c8aee88a5da44346d22cd61a88c",
+   "tsha": "db6d3f6c89ad2c0d8d9a538d93bcb99a853b30afa76e16cd20ad9f0ae583a6d3",
+   "page": "https://commons.wikimedia.org/?curid=190872796"
+  },
+  {
+   "id": "forest191191705",
+   "cat": "forest",
+   "title": "מפל ובריכה, מחוז האגמים",
+   "by": "צילום: Julian Herzog · CC BY-SA 4.0",
+   "sha": "d91e37e6d5a1a616ea72eab9fbdd101f94da1a6880efa8b5039d241b262362a0",
+   "tsha": "34a761404b887e88e4c9b2ebe022ed8630ddaa8502f16dd0fe901bd0db2fbe4c",
+   "page": "https://commons.wikimedia.org/?curid=191191705"
+  },
+  {
+   "id": "desert180086223",
+   "cat": "desert",
+   "title": "עץ בעמק המת, נמיביה",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "287c621c9fb8c4c2ac2a8cb3d65b902648d9450831d529c3720799b5afa25c3d",
+   "tsha": "3e35f177acba75bd00a8292928b50a2f76536ac61c1991710e6e06cdd6aebed5",
+   "page": "https://commons.wikimedia.org/?curid=180086223"
+  },
+  {
+   "id": "space138425687",
+   "cat": "space",
+   "title": "ערפילית אוריון",
+   "by": "צילום: Wikimedia Commons · CC BY-SA 3.0 igo",
+   "sha": "504d2f6dc6f5334696374b1baec05670e10638f7c14f74c424bc9b776ca735d8",
+   "tsha": "59452cdbd47060b2173610426259601d2179a9e2837e86bb5804be4b3af4bfd0",
+   "page": "https://commons.wikimedia.org/?curid=138425687"
+  },
+  {
+   "id": "city123336249",
+   "cat": "city",
+   "title": "גשר הלגיונות, פראג",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "d8064ada5e75d7c6143810f00ca6a95a91936cbc042c6e695f5d028af08b4d02",
+   "tsha": "efc25ebda16e956c4e8a633e7fcd3061b5de9833f3c668037c8e4639e29b08d3",
+   "page": "https://commons.wikimedia.org/?curid=123336249"
+  },
+  {
+   "id": "animals121293459",
+   "cat": "animals",
+   "title": "ברבור בשקיעה, אגם ז׳נבה",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "40516d342cd94ceb1e4ac5ac55281448c825faefe6b0b3eb07da6176f2922816",
+   "tsha": "99a1524b4dd8c71da6e818f9b308ebad15449dc20731637f265d567b86d57e1d",
+   "page": "https://commons.wikimedia.org/?curid=121293459"
+  },
+  {
+   "id": "flowers196721727",
+   "cat": "flowers",
+   "title": "חמנייה מקרוב",
+   "by": "צילום: George Chernilevsky · CC BY 4.0",
+   "sha": "cb102f8bfdcf42654527da32fa6ed933c2c5aedb22c64004a9e14b5eb8f21a44",
+   "tsha": "eb44256098f356bc5aae7524d850d4c08cdde9d846794f58d42f5558327c713c",
+   "page": "https://commons.wikimedia.org/?curid=196721727"
+  },
+  {
+   "id": "architecture42863526",
+   "cat": "architecture",
+   "title": "ספריית מנזר אלטנבורג, אוסטריה",
+   "by": "צילום: Uoaei1 · CC BY-SA 4.0",
+   "sha": "f3cfc0f3ec92cb900fa9924d379b777f7732b568e0eb072688ffdd0712490fd7",
+   "tsha": "6d286d575e28d42d0c4fc96bdd4dd92a4ae03bc453f912c0780dd4ddb5daeb6c",
+   "page": "https://commons.wikimedia.org/?curid=42863526"
+  },
+  {
+   "id": "israel15120758",
+   "cat": "israel",
+   "title": "הכנרת ליד כפר נחום",
+   "by": "צילום: Berthold Werner · CC BY-SA 3.0",
+   "sha": "e47a96e53aaa4788eca17f29e9209188f9534df8268cff4ca576d1699e1c6086",
+   "tsha": "92e0d0f07d13e447329bd2758c219ef0d1fe7c26fca94c0ac05202107dc9374d",
+   "page": "https://commons.wikimedia.org/?curid=15120758"
+  },
+  {
+   "id": "japan100150906",
+   "cat": "japan",
+   "title": "גשר אבן ליער",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "a108a3980689fb4f6185b1f9324f033d09a86ad0ddac7d2a55227b3bdecf3ba2",
+   "tsha": "c87142b2871d0db8ba3b342087ea70dbf0055894310a7ba1c135244eb030d405",
+   "page": "https://commons.wikimedia.org/?curid=100150906"
+  },
+  {
+   "id": "sky201863386",
+   "cat": "sky",
+   "title": "שקיעה באגם לזינה, איטליה",
+   "by": "צילום: Albus65 · CC BY-SA 4.0",
+   "sha": "99a3a9aad002e15359b5c6a33eb69e1c3ea5ead907747e4235d57c404812afe7",
+   "tsha": "1c5d78a54d73362af24180f491072b40e9c4e9979439cb2b9926d6cba75f9e9f",
+   "page": "https://commons.wikimedia.org/?curid=201863386"
+  },
+  {
+   "id": "underwater151816696",
+   "cat": "underwater",
+   "title": "דג שושנון",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "1fb38c0e06aaf31a8dc099ba7554f8ff49874869d0ad8d8180e483026773a19e",
+   "tsha": "b316557c80e650301f72da8faf05e5f3532843f64662af6f12954fec41e98a06",
+   "page": "https://commons.wikimedia.org/?curid=151816696"
+  },
+  {
+   "id": "sea146893169",
+   "cat": "sea",
+   "title": "מגדלור בחוף מסיו, ברזיל",
+   "by": "צילום: André Lage Freitas Derivative work: Wilfredor Deri · CC BY-SA 4.0",
+   "sha": "f3efc4a1a33a899b35d5cd84e7f1abbd792f546c35a046df744bc04ac0553f84",
+   "tsha": "d862cf03af0d63f9dc1b9eaa1906e92985f9a44c43e8351987fab74555d52e5f",
+   "page": "https://commons.wikimedia.org/?curid=146893169"
+  },
+  {
+   "id": "mountains97204177",
+   "cat": "mountains",
+   "title": "אגם באלפים הצרפתיים",
+   "by": "צילום: Krzysztof Golik · CC BY-SA 4.0",
+   "sha": "0f4f5f190624d04c7e6685a1bf440f8b31f53ffec8bd1fea75633832abc6a37a",
+   "tsha": "03c7183071b19a9db04a565858ebcc8470f3e5224cdd912fd7edae60d90987b4",
+   "page": "https://commons.wikimedia.org/?curid=97204177"
+  },
+  {
+   "id": "forest117574679",
+   "cat": "forest",
+   "title": "עץ בערפל, גרמניה",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "67b52aa3c98c3454a3606e48438de36a98c41c9b0f6850feaa43ee91d642487f",
+   "tsha": "5ec3c301a966c7f0c35a2895d00beaeb4ae07972d3fa4ce0f1f8a7d5498a9469",
+   "page": "https://commons.wikimedia.org/?curid=117574679"
+  },
+  {
+   "id": "desert127859994",
+   "cat": "desert",
+   "title": "מצפה כוכבים באריזונה",
+   "by": "צילום: KPNO/NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0",
+   "sha": "953b950f98e18bc0dfda782986aeacd4de8c25620027bc635029f6cf2be31763",
+   "tsha": "fbe1ccce2d7cc5ea0fd665e1a65739a765170858f2523bb2196ee38202b24a36",
+   "page": "https://commons.wikimedia.org/?curid=127859994"
+  },
+  {
+   "id": "space198921402",
+   "cat": "space",
+   "title": "גלקסיית המשולש",
+   "by": "צילום: Lviatour · CC BY-SA 4.0",
+   "sha": "e553d045b549256fe0cf8c773aadd9064772d484410038ec2d1ca83edc6da583",
+   "tsha": "160f47665e8d517bad2483709d943a5e4194cc8bb5abc582fda4e45fa5cd1473",
+   "page": "https://commons.wikimedia.org/?curid=198921402"
+  },
+  {
+   "id": "city143846374",
+   "cat": "city",
+   "title": "פרנקפורט בשקיעה",
+   "by": "צילום: Marco Nürnberger · CC BY 2.0",
+   "sha": "07b2b0c0fd5b62261866c14fc31a882f5309e95073469fe5ed95aa9ccb18823a",
+   "tsha": "40a90b801d0e0e89e09e3517110392230e320d352c56f7ccb96f1a1ebfd2c410",
+   "page": "https://commons.wikimedia.org/?curid=143846374"
+  },
+  {
+   "id": "animals151091609",
+   "cat": "animals",
+   "title": "אריה, קניה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "58af70d25e4bbd8a3d8afe6f141b6e55b9a67a96e22de05d094db7e580e428af",
+   "tsha": "866a2d7e43f04689713920d3ddc665dd3a2b77a157d98924ea63783d69ef97c3",
+   "page": "https://commons.wikimedia.org/?curid=151091609"
+  },
+  {
+   "id": "flowers176785789",
+   "cat": "flowers",
+   "title": "אחו בהרי הסמוקי",
+   "by": "צילום: Rhododendrites · CC BY-SA 4.0",
+   "sha": "8943c3fcea36e07a23a538c8430b36570ed68d805452b358e0113dc69a005d10",
+   "tsha": "07796c4f93cfafadd724e70f59252187ffdacbecac9b9ec9c55c88ad05fb271f",
+   "page": "https://commons.wikimedia.org/?curid=176785789"
+  },
+  {
+   "id": "architecture82985372",
+   "cat": "architecture",
+   "title": "תקרת ארמון צ׳הל סותון, איספהאן",
+   "by": "צילום: Amir Pashaei · CC BY-SA 4.0",
+   "sha": "a89f038f4c5c5ef389840d428ca67d1dcaff556e64683f3bf9a39c1748aaa439",
+   "tsha": "0aa813bfb8236cb9e4696b080ccbd12a8085e524b3f981af2add43307dcb00a2",
+   "page": "https://commons.wikimedia.org/?curid=82985372"
+  },
+  {
+   "id": "israel15121023",
+   "cat": "israel",
+   "title": "חוף הכנרת, טבחה",
+   "by": "צילום: Berthold Werner · CC BY-SA 3.0",
+   "sha": "d9a04b77d808317eb9ebbd659928dcaedc1e30412f48c656e171d90c662c248b",
+   "tsha": "49cdaf687f53349b05dd8d344c18ea101b0888a03a762e926e305aa710b18180",
+   "page": "https://commons.wikimedia.org/?curid=15121023"
+  },
+  {
+   "id": "japan73728879",
+   "cat": "japan",
+   "title": "גן יפני, סקאי",
+   "by": "צילום: Laitche · CC BY-SA 4.0",
+   "sha": "345505b5d122b47af7591edfefff85b28ba532b1a5e25281267a2661adb0a99b",
+   "tsha": "d08ccf3e7ee59a830493c168298b10b4e144dd154c00fa2b6770ec6b3e5df23b",
+   "page": "https://commons.wikimedia.org/?curid=73728879"
+  },
+  {
+   "id": "sky79936661",
+   "cat": "sky",
+   "title": "ענני לילה זוהרים, גרמניה",
+   "by": "צילום: Matthias Süßen · CC BY-SA 4.0",
+   "sha": "174a8ec85fa14e9bfafbd11cbfa9476b45b547b8e8ef0792b9e171515749f128",
+   "tsha": "cdf8648a297fd3752c2cef8369eb24ac6175c806c4cb5ee02671a1ac0abb0389",
+   "page": "https://commons.wikimedia.org/?curid=79936661"
+  },
+  {
+   "id": "underwater149647399",
+   "cat": "underwater",
+   "title": "ליצן ים בשושנת ים",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "dcc334089f322fafd212a1caa415d54a7cace4da06bca4e7e3cf783962aac1f5",
+   "tsha": "35a43fc45d43b28ceb22012d6e75c33a10c7a0c5f7bd3204d79f393d38e87771",
+   "page": "https://commons.wikimedia.org/?curid=149647399"
+  },
+  {
+   "id": "sea203675527",
+   "cat": "sea",
+   "title": "קצף ואבנים, טנריף",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "df06c223b1e21d20e93656bd1ced696dbb4d74cdfb331fe890882b515815ea3f",
+   "tsha": "4d1e3f1408376e7ce62468c0995b36e0aca49f9095c0d0cfa90ee591b475885e",
+   "page": "https://commons.wikimedia.org/?curid=203675527"
+  },
+  {
+   "id": "mountains164517125",
+   "cat": "mountains",
+   "title": "בריכה כחולה בקרחון, אלסקה",
+   "by": "צילום: Eric Kilby · CC BY-SA 2.0",
+   "sha": "d9d95690b13f7897054e82202c0b41cc5065824ec99d3cdbc489cc667d655948",
+   "tsha": "110ccee34d59290da951d780d8feb6df8c2c010e1a7b787f484646f6d152827a",
+   "page": "https://commons.wikimedia.org/?curid=164517125"
+  },
+  {
+   "id": "forest37281051",
+   "cat": "forest",
+   "title": "מפל אקסאראר, איסלנד",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "032cd0f3f63dae78d8c78c308f06bc0e6b72cbaa9bd5bfbd1485c06d31267d43",
+   "tsha": "c495322620dfbffc80f0f5a4dfd555b115819c3597038066de6ff8b17c7a8ab0",
+   "page": "https://commons.wikimedia.org/?curid=37281051"
+  },
+  {
+   "id": "desert178411518",
+   "cat": "desert",
+   "title": "דיונה 45 בזריחה, נמיביה",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "42ca1b8e0659101e143ff455dec3e35ef9e07f99831bf77b05ab6eeffae36368",
+   "tsha": "71012f0718778098c64374735e7368b671f1addc8e09a1cd430723c8babb3b4c",
+   "page": "https://commons.wikimedia.org/?curid=178411518"
+  },
+  {
+   "id": "space40688033",
+   "cat": "space",
+   "title": "צפון אירופה מהחלל",
+   "by": "צילום: NASA/Scott Kelly · Public domain",
+   "sha": "4c41b6684e8d839203ab1090962bc182904b827ce4d2d567e97aa4743b188ffa",
+   "tsha": "c2548556dc4e8d606cde0dc17ed437467269eafe3e07536959b2c53d4fa7dade",
+   "page": "https://commons.wikimedia.org/?curid=40688033"
+  },
+  {
+   "id": "city155456362",
+   "cat": "city",
+   "title": "סתיו בסנטרל פארק, ניו יורק",
+   "by": "צילום: Superbass · CC BY-SA 4.0",
+   "sha": "6cef4e3eeb0a066012b5b36db4d1eba6b8668226f5275573329b33be714ca72f",
+   "tsha": "41b3e811e996da80edafe32bc7a92219cbca72b90e201dfbc0b0fd01b3d8cdd8",
+   "page": "https://commons.wikimedia.org/?curid=155456362"
+  },
+  {
+   "id": "animals112511565",
+   "cat": "animals",
+   "title": "שלדג פורש כנפיים",
+   "by": "צילום: Alexis LOURS · CC BY 2.0",
+   "sha": "b104caa35980300332c6da05759508252a3ed5c162596f4402899ac896a0c41b",
+   "tsha": "dff2e2bb7c8edce920d58aba5de7c582b237deb04ebd58297c630336e9ae28a1",
+   "page": "https://commons.wikimedia.org/?curid=112511565"
+  },
+  {
+   "id": "flowers116302315",
+   "cat": "flowers",
+   "title": "כלנית אדומה",
+   "by": "צילום: Ermell · CC BY-SA 4.0",
+   "sha": "d3e0394318c81d76a94d5326224db282e4e3c7d490d477c05090d2cdd0584d02",
+   "tsha": "24c0c588686e7e3954a11c85f7f03447f7bbc68bc36ef1993e80b2b28f7f71f0",
+   "page": "https://commons.wikimedia.org/?curid=116302315"
+  },
+  {
+   "id": "architecture199553169",
+   "cat": "architecture",
+   "title": "קמרון ביורק, אנגליה",
+   "by": "צילום: Benjamin Smith · CC BY-SA 4.0",
+   "sha": "2747b693709d7099e5b1ef00a86afa7fd5e9a7fe45159bab20f46548b9e9405f",
+   "tsha": "8dc55cca07f8fdc9b1e66cfed7677b9f301ef7fc22d6f8a9aa26948c721e32cd",
+   "page": "https://commons.wikimedia.org/?curid=199553169"
+  },
+  {
+   "id": "israel89476403",
+   "cat": "israel",
+   "title": "חומות ומגדל דוד, ירושלים",
+   "by": "צילום: Pudelek · CC BY-SA 4.0",
+   "sha": "54985e9bf3eb065212bc02cccc6ee272a091ad3386dac41112e9ff039a504cf9",
+   "tsha": "9dc1e85f07bc7e454bd2a5d68ea24f119bc48f19f14db7fa457b3b289fcd758d",
+   "page": "https://commons.wikimedia.org/?curid=89476403"
+  },
+  {
+   "id": "japan92787336",
+   "cat": "japan",
+   "title": "סמטה בקיוטו",
+   "by": "צילום: Wikimedia Commons · CC BY-SA 4.0",
+   "sha": "fb9490225de576a510f02059f3b6d1f3f315d35ffa516e9805099f9f2794aae1",
+   "tsha": "67d1145641047fc7bcbff020aea078cc0d249063662e7a6a27a8e274c51733a5",
+   "page": "https://commons.wikimedia.org/?curid=92787336"
+  },
+  {
+   "id": "sky204145109",
+   "cat": "sky",
+   "title": "זריחה במפרץ, ניו זילנד",
+   "by": "צילום: Lech Szymanski · CC BY 4.0",
+   "sha": "ef8e9af72b28eb0d9d0c3a88f89b9e7b4f8bd6eac4afdc03a0ffe0602bd2669a",
+   "tsha": "7b50bcdf57b91a118076c4842109fc6f5c8c60cb1a328f91638523943f24a70f",
+   "page": "https://commons.wikimedia.org/?curid=204145109"
+  },
+  {
+   "id": "underwater35740544",
+   "cat": "underwater",
+   "title": "מנטה ענקית",
+   "by": "צילום: Arturo de Frias Marques · CC BY-SA 4.0",
+   "sha": "3485ef39d8a08f0330bf7c56e1ce0e5fa2cd0c2d03159013f53e20d2c387e635",
+   "tsha": "74c94b24a7fcb9814ff8cd36adf6e1a5ffd009db56602e072a6dc6e87bea9a54",
+   "page": "https://commons.wikimedia.org/?curid=35740544"
+  },
+  {
+   "id": "sea62984333",
+   "cat": "sea",
+   "title": "שקיעה בים הבלטי",
+   "by": "צילום: Jar.ciurus · CC BY 3.0",
+   "sha": "c0c144e2732ed678ab1a69efaaf5bcd2c3240764d64400d498869e241426f81d",
+   "tsha": "ee45d9536bda36ba815a1675aa671d0f18ceede56f93f99d4f5d02294f76157f",
+   "page": "https://commons.wikimedia.org/?curid=62984333"
+  },
+  {
+   "id": "mountains59208791",
+   "cat": "mountains",
+   "title": "בקתה בשלג, הקרפטים",
+   "by": "צילום: Михайло Пецкович · CC BY-SA 4.0",
+   "sha": "b552dee04babd1006a9aa358cc4e21bd906504e527f6a230672a5708a5048694",
+   "tsha": "2767c7c3a1eb53b49292e6505df025404891035ce848101057dbfe167a0f71d7",
+   "page": "https://commons.wikimedia.org/?curid=59208791"
+  },
+  {
+   "id": "forest183626567",
+   "cat": "forest",
+   "title": "נחל בסתיו, סקוטלנד",
+   "by": "צילום: Eric Kilby · CC BY-SA 4.0",
+   "sha": "b15736456334d28814f2c07c73baccb53a4e3f82672ce9c48ba14ac616f994c7",
+   "tsha": "14f98f486c5ee8c24b7fadeba2b56a60863872db8bc3b198326a1ebe3882e552",
+   "page": "https://commons.wikimedia.org/?curid=183626567"
+  },
+  {
+   "id": "desert181001640",
+   "cat": "desert",
+   "title": "סלע הגל, אריזונה",
+   "by": "צילום: Romain Guy · CC0",
+   "sha": "a24da33b793469f8ac9a4a5e6c074dfcfc5371baabfd52cab134d90b5e274913",
+   "tsha": "f708662aa3dba9f3c6b1324d992ae64e776f81ecbcc80b8a339650de15b5d3f4",
+   "page": "https://commons.wikimedia.org/?curid=181001640"
+  },
+  {
+   "id": "space130147291",
+   "cat": "space",
+   "title": "גלקסיה NGC 2403",
+   "by": "צילום: KPNO/NOIRLab/NSF/AURA/M. T. Patterson · CC BY 4.0",
+   "sha": "54a96a0554ec130ba2a94878f2322644c268c6b45abb1dbadc944345fe552477",
+   "tsha": "597aa7e32cb484c74d7a21e56d42731254e2561e8715ea37c444ba5fd9ee31b3",
+   "page": "https://commons.wikimedia.org/?curid=130147291"
+  },
+  {
+   "id": "city29895102",
+   "cat": "city",
+   "title": "נמל ויקטוריה, הונג קונג",
+   "by": "צילום: Wilfredo Rodríguez · CC0",
+   "sha": "bd08f20fead69a99408c2dabb9aa48f8154ed9248b78c8ff4399e04129a5446b",
+   "tsha": "67f9c13a5e90291db145ede8169b55eb172098acb5b918a4d4aca87b4b4a3f93",
+   "page": "https://commons.wikimedia.org/?curid=29895102"
+  },
+  {
+   "id": "animals154944567",
+   "cat": "animals",
+   "title": "פלמינגו בקמארג, צרפת",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "051d56ace82d9d19e5346be3fbb40d929303f2f9bf858a6a83b156fbaaec83af",
+   "tsha": "3f0a97e9546420964170adef08673efd3a09b988e53169a578e1730cf6778095",
+   "page": "https://commons.wikimedia.org/?curid=154944567"
+  },
+  {
+   "id": "flowers77675052",
+   "cat": "flowers",
+   "title": "סחלב לבן",
+   "by": "צילום: Uoaei1 · CC BY-SA 4.0",
+   "sha": "c57987b723abe8621226947ae2dc53aa53c6bdc245eb40a30af9cbe4e48a1e27",
+   "tsha": "1a42a4c3d6d07031c7ac386d692b4b57146fd82d6074569eec72f9126750bcbb",
+   "page": "https://commons.wikimedia.org/?curid=77675052"
+  },
+  {
+   "id": "architecture82830496",
+   "cat": "architecture",
+   "title": "חלונות צבעוניים, כאשאן",
+   "by": "צילום: Amir Pashaei · CC BY-SA 4.0",
+   "sha": "22c3bf8971adcf5c37a5b3cd087188f31cd0c1a5b135445ec79531e0cad2fd85",
+   "tsha": "0075c5ec980c469c453d0cc09ceeeb461a59a375e7944f2976b44b7915c00143",
+   "page": "https://commons.wikimedia.org/?curid=82830496"
+  },
+  {
+   "id": "israel85796664",
+   "cat": "israel",
+   "title": "עננים גולשים למכתש רמון",
+   "by": "צילום: ZeevStein · CC BY-SA 4.0",
+   "sha": "753f5c7398fba257966ae9b3dd53f2e96ba678f352ce28d884a1b7ac589616c8",
+   "tsha": "061b076b2e634d0a9da508d88865886d68f84e716c21f41a6ea37b57e29e7bd0",
+   "page": "https://commons.wikimedia.org/?curid=85796664"
+  },
+  {
+   "id": "japan53627077",
+   "cat": "japan",
+   "title": "טירת הימג׳י",
+   "by": "צילום: Martin Falbisoner · CC BY-SA 4.0",
+   "sha": "f7f521894b5a060a56aa0e47a4fe60efcd6b8c9982710fbdf29e19584ff15bc2",
+   "tsha": "274beccdcaef7bffb0586d8e5f7dbda77266fa1e590401e1116a72ebe63683d0",
+   "page": "https://commons.wikimedia.org/?curid=53627077"
+  },
+  {
+   "id": "sky70742361",
+   "cat": "sky",
+   "title": "שובר גלים בשקיעה, קנדה",
+   "by": "צילום: Michal Klajban · CC BY-SA 4.0",
+   "sha": "734398ac24971beaa121772eec43bd8edb04525cd86cee1e6a72d273f72b4785",
+   "tsha": "f100e953d5059a8cd52d7131a5f114c2787f8c79e8abf3cba996c02197d1405f",
+   "page": "https://commons.wikimedia.org/?curid=70742361"
+  },
+  {
+   "id": "underwater107198109",
+   "cat": "underwater",
+   "title": "מדוזה כחולה",
+   "by": "צילום: W.carter · CC BY-SA 4.0",
+   "sha": "eb1d9ac31baf421857c97fb4f774bb045a192e276280551e0388f6fdbe5e4397",
+   "tsha": "da1a3e3d0a866af1d9ee637ac8505386c408d1be3a0ed5a3eec0acac319ec166",
+   "page": "https://commons.wikimedia.org/?curid=107198109"
+  },
+  {
+   "id": "sea203675526",
+   "cat": "sea",
+   "title": "גל בשקיעה, טנריף",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "050e00d00ef9f1844d359c9564937fa6c586380e087762492873087ac2b6d139",
+   "tsha": "3195e681476f1e11fbc1ed448b2c61009e7bfa3ed69efc73fe32c8099c74143a",
+   "page": "https://commons.wikimedia.org/?curid=203675526"
+  },
+  {
+   "id": "mountains95797606",
+   "cat": "mountains",
+   "title": "אחו באלפים הצרפתיים",
+   "by": "צילום: Krzysztof Golik · CC BY-SA 4.0",
+   "sha": "5c2e2b6e9c406bb7763c5d23a6c65e984bd6d17f85093622178dd44331b6cbb6",
+   "tsha": "45cf93a4f458c23a10349cf55893f661f37d6cd919b1d2e2f7e3a0886c4ed1ed",
+   "page": "https://commons.wikimedia.org/?curid=95797606"
+  },
+  {
+   "id": "forest127346228",
+   "cat": "forest",
+   "title": "צמרות בשלג, שוודיה",
+   "by": "צילום: W.carter · CC BY-SA 4.0",
+   "sha": "ed3405f4e8b5049ed629d04b082e9462bd20617236992346962315f7324cfe3f",
+   "tsha": "75bc0455f52ca8558f2bbe826894be1916a3db923f3bc60ef8abd4d5f581cd74",
+   "page": "https://commons.wikimedia.org/?curid=127346228"
+  },
+  {
+   "id": "desert17901222",
+   "cat": "desert",
+   "title": "המנזר בפטרה, ירדן",
+   "by": "צילום: Diego Delso · CC BY-SA 3.0",
+   "sha": "0b7403f9f069e154028b29ad3348b1896aadd65b3837c02be7c51ec15813eca5",
+   "tsha": "11e39ffd9e03a2724880abc7bba2a6b8cd1e4f18b076a59ddac0361a0a1b8c5e",
+   "page": "https://commons.wikimedia.org/?curid=17901222"
+  },
+  {
+   "id": "space188332412",
+   "cat": "space",
+   "title": "כדור הארץ מאחורי הירח",
+   "by": "צילום: NASA Johnson Space Center / NASA · Public domain",
+   "sha": "e073ace2c70b160ac1c6ada60dc3351e86b930750e198a99a6906726ed98413d",
+   "tsha": "a4b57ff0bd1dc7fb25cb9f84227bfc516b6eac827f0c35fcbb3c02c2a746be9e",
+   "page": "https://commons.wikimedia.org/?curid=188332412"
+  },
+  {
+   "id": "city123331218",
+   "cat": "city",
+   "title": "טירת פראג בלילה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "5919eeea6bb373ba07879031ae600ec7af190946444b1e7f4e0ce81233e6c317",
+   "tsha": "b8df4857aff6c6bbef1e323feb6db59a621717370fcfe4929c95a8580d3612f2",
+   "page": "https://commons.wikimedia.org/?curid=123331218"
+  },
+  {
+   "id": "animals151312926",
+   "cat": "animals",
+   "title": "מלך הסרנגטי",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "8ff30feb5f316124b43485874ef2e377da7bbc08b79014428ab7e43033f4d3a5",
+   "tsha": "cd3023a3cebc5ec85fa206a314b61982bcaf9fedd75e5d2558d38520f611966e",
+   "page": "https://commons.wikimedia.org/?curid=151312926"
+  },
+  {
+   "id": "flowers193838181",
+   "cat": "flowers",
+   "title": "פרגים וקמומיל",
+   "by": "צילום: JackyM59 · CC BY-SA 4.0",
+   "sha": "522b88c2a5ff8ce28c90b1f64d2a4e4e6e4b1c4c4e45ce884055c1aa6f908e4f",
+   "tsha": "09c1712a8f3d677b67552644f284f7464718dd859c303aff5bd081db8b8e27bb",
+   "page": "https://commons.wikimedia.org/?curid=193838181"
+  },
+  {
+   "id": "architecture67119713",
+   "cat": "architecture",
+   "title": "חדר העבודה בבית אבוטספורד, סקוטלנד",
+   "by": "צילום: Michael D Beckwith · CC0",
+   "sha": "fec36d6c067ce6e58760e506ee158860df282652453c92b1c7ac3d2d73d453e2",
+   "tsha": "7b8d15b07cdda1808a4c40368d8e9dc379778fab61bdd4fb00f6e187d3c14389",
+   "page": "https://commons.wikimedia.org/?curid=67119713"
+  },
+  {
+   "id": "israel14541838",
+   "cat": "israel",
+   "title": "גגות העיר העתיקה, ירושלים",
+   "by": "צילום: Berthold Werner · CC BY-SA 3.0",
+   "sha": "559727431a092563f5d56d0bd65442ef3e4b8e1cc7feea04f8c5f86e60e41edd",
+   "tsha": "0482a239db90bbc7662a9eb1e3155d064276a0ca276cbbb9334b94896796f22b",
+   "page": "https://commons.wikimedia.org/?curid=14541838"
+  },
+  {
+   "id": "japan85860114",
+   "cat": "japan",
+   "title": "יער הבמבוק, קיוטו",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "d94bef6275ae19645189bc50cd25b5ca9e37863e5d9b7358c207a241fad795e3",
+   "tsha": "2a5e023a2ad0f1d4c10c35c9a796db187d36422c7d87b0dff267dafefd8c91db",
+   "page": "https://commons.wikimedia.org/?curid=85860114"
+  },
+  {
+   "id": "sky170576393",
+   "cat": "sky",
+   "title": "סוסים בזריחה, אנגליה",
+   "by": "צילום: Joana Kruse joanaimages.com · CC BY-SA 4.0",
+   "sha": "55fba5d25f02f9757b12c49f825557d68bce5714c94120d6ac73835c76c63ed5",
+   "tsha": "8b8661425c5286c2f249f61a35fcf28fe53b26dad645f96213ae00d69bf813cb",
+   "page": "https://commons.wikimedia.org/?curid=170576393"
+  },
+  {
+   "id": "underwater106036540",
+   "cat": "underwater",
+   "title": "מדוזות, שוודיה",
+   "by": "צילום: W.carter · CC BY-SA 4.0",
+   "sha": "103b2bbb4f11ea43f6711fba521823a7676aed18a0c71c3e00e393f4d33c2f78",
+   "tsha": "398a1904ec08bd0db730802d3c58e282e6b90aeab4e9aeb0afaeed15ca53217e",
+   "page": "https://commons.wikimedia.org/?curid=106036540"
+  },
+  {
+   "id": "sea46088057",
+   "cat": "sea",
+   "title": "ים סוער, פורטוגל",
+   "by": "צילום: Alvesgaspar · CC BY-SA 4.0",
+   "sha": "0ad41a6ed0b42840ae017f8cc9d918b55a388e7f8375c732c1d5397661ce1a19",
+   "tsha": "9b9145152e64fcdbd942a6dd0a7fc13a04874fd7e56a322047781c0757ef035a",
+   "page": "https://commons.wikimedia.org/?curid=46088057"
+  },
+  {
+   "id": "mountains167644305",
+   "cat": "mountains",
+   "title": "אגם בעמק האודם, נפאל",
+   "by": "צילום: Megaurab09 · CC BY-SA 4.0",
+   "sha": "42d0b46dced6a9953137dd9e7780558c8663e549b81af612b1f654d6726ced56",
+   "tsha": "a3dc6bf652fe105cfda61b8ea634bba71551877d777dfe53d817f3f6ab620eb6",
+   "page": "https://commons.wikimedia.org/?curid=167644305"
+  },
+  {
+   "id": "forest70640045",
+   "cat": "forest",
+   "title": "דרך יער מושלגת, אוקראינה",
+   "by": "צילום: George Chernilevsky · Public domain",
+   "sha": "a3d7cb1dd638670b1adb50e0789ba2222fa6508bd975e92989f90353507d48ba",
+   "tsha": "613e576bdaba00ffbb4f8092ed1258f7add2dbb40be5bc0606272dbdcb095e29",
+   "page": "https://commons.wikimedia.org/?curid=70640045"
+  },
+  {
+   "id": "desert59370985",
+   "cat": "desert",
+   "title": "פיתול הפרסה, אריזונה",
+   "by": "צילום: Thomas Wolf · CC BY-SA 3.0",
+   "sha": "e6718f56be528b3c3b591e3295f156fff90df227ff96c16d6abbef087f58c9a7",
+   "tsha": "1b03b5ee69ceabb3861dcbb08661cf063ffeaa8dc57e09539c5c5e9425123da1",
+   "page": "https://commons.wikimedia.org/?curid=59370985"
+  },
+  {
+   "id": "space7348699",
+   "cat": "space",
+   "title": "גלקסיית הסומבררו באינפרא אדום",
+   "by": "צילום: NASA/JPL-Caltech and The Hubble Heritage Team · Public domain",
+   "sha": "b613fddcf1b4c273e7260f08e4e4b58bd0acd48f841b4ee1e77e316579964790",
+   "tsha": "e7c92d5c04a610b323cb5f3ca525f0fa9daa73013bbc4b9e1064b3cdac5883ba",
+   "page": "https://commons.wikimedia.org/?curid=7348699"
+  },
+  {
+   "id": "city155281206",
+   "cat": "city",
+   "title": "דרום מנהטן בערב",
+   "by": "צילום: Superbass · CC BY-SA 4.0",
+   "sha": "6b8fae08fb7c2070cced686db75fe5eaf668090dd2a6257de797ef2dfa21fac8",
+   "tsha": "aa5a39b1845804ad8bd49073d8bbe7c5fc8abaf2e5fae3f6396092908dd34bcc",
+   "page": "https://commons.wikimedia.org/?curid=155281206"
+  },
+  {
+   "id": "animals148212952",
+   "cat": "animals",
+   "title": "זברות, מוזמביק",
+   "by": "צילום: Charles J. Sharp · CC BY-SA 4.0",
+   "sha": "999d3319ebffc68bfbdf6cd18b4423e00e310d7343504285376872d11966459d",
+   "tsha": "a11d81da72ebc26d1b6fcfdceb615d0ee31a10337707f2e497a7aaa2e6ff7eeb",
+   "page": "https://commons.wikimedia.org/?curid=148212952"
+  },
+  {
+   "id": "flowers68304845",
+   "cat": "flowers",
+   "title": "סחלב סגול",
+   "by": "צילום: Uoaei1 · CC BY-SA 4.0",
+   "sha": "549a8b1983befa99a0be965149557ad21e014d7a33bd8ea596c5a60849bb93e1",
+   "tsha": "d04ae29ff1439a8a6c405474cc61c2206b2cc226f1cad19f048248fe851424e0",
+   "page": "https://commons.wikimedia.org/?curid=68304845"
+  },
+  {
+   "id": "architecture82830311",
+   "cat": "architecture",
+   "title": "כיכר נקש-אי ג׳האן, איספהאן",
+   "by": "צילום: Amir Pashaei · CC BY-SA 4.0",
+   "sha": "1c815c2251e9c9a56f3c9a6709658a574d24ca8cb062629cd062e6dc1d98c6d6",
+   "tsha": "63827d226dd666cd650a36fb3de007c89292349070c75a1510412e80dc24de40",
+   "page": "https://commons.wikimedia.org/?curid=82830311"
+  },
+  {
+   "id": "israel72785287",
+   "cat": "israel",
+   "title": "ספינה בחוף הבונים-דור",
+   "by": "צילום: טל שמע · CC BY-SA 4.0",
+   "sha": "1eefd6b48ae309df75d74d0a9a20a69003a842fbb1f3420226b06cff4af54167",
+   "tsha": "cd1689aa7351a28077dcc42927de561ed07ab6b4be47ce7f834901d0bb465177",
+   "page": "https://commons.wikimedia.org/?curid=72785287"
+  },
+  {
+   "id": "japan177267179",
+   "cat": "japan",
+   "title": "גשר מקדש הייאן, קיוטו",
+   "by": "צילום: Jakub Hałun · CC BY 4.0",
+   "sha": "9ef2bdb0bd1b53f7792921ef55461fa51a2f1ad643e98b8b5d317d42b07a0038",
+   "tsha": "c0426b1f914b55dc2bfc0a47f5db5144cfeae87fb14e0b5efc72640fe32f6cac",
+   "page": "https://commons.wikimedia.org/?curid=177267179"
+  },
+  {
+   "id": "sky184435017",
+   "cat": "sky",
+   "title": "בוקר באגם טאהו",
+   "by": "צילום: John D. · CC BY 2.0",
+   "sha": "53cf721b5869609a1d6e98e6a583967375d5d99609a179ec79fba99e567d25da",
+   "tsha": "b07886497e8c60f338b3f95ee2b1c0a1f120689596fe787564f3829a6fb65433",
+   "page": "https://commons.wikimedia.org/?curid=184435017"
+  },
+  {
+   "id": "underwater193272939",
+   "cat": "underwater",
+   "title": "שושנון מדגסקר",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "da7bbe6d82a802d90727b4a404deef3ae7925354c0f4213367a5bb51354807e0",
+   "tsha": "a8ca34ae3216ba0a51b168abdb2c96e8e8716a5800b13e5979ed7766617df243",
+   "page": "https://commons.wikimedia.org/?curid=193272939"
+  },
+  {
+   "id": "sea175969753",
+   "cat": "sea",
+   "title": "האי פאדאר, אינדונזיה",
+   "by": "צילום: Jakub Hałun · CC BY 4.0",
+   "sha": "1aac31f2bfa4d34b7f6e0971d5e7362abdb1137095099cf397b253211780e4f9",
+   "tsha": "d3c466019fb58b8f8b031be0929ceb1edd48796d7722f2e1834be0946b3a02ad",
+   "page": "https://commons.wikimedia.org/?curid=175969753"
+  },
+  {
+   "id": "mountains204619063",
+   "cat": "mountains",
+   "title": "ערפל במטאורה, יוון",
+   "by": "צילום: Nikolaos Dresos · CC BY-SA 4.0",
+   "sha": "3a0a4a344808cc5302b564b19705245ed2d2a3a65a5694e08781da935b7c1e7e",
+   "tsha": "c2d9aa88cb14a33355984e6449375aa427bf57bf7c72083c7965b09d9317d35e",
+   "page": "https://commons.wikimedia.org/?curid=204619063"
+  },
+  {
+   "id": "forest124376039",
+   "cat": "forest",
+   "title": "גשר בשלכת, גרמניה",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "20c127e7a67fd2708c7da0a3d3d460176bcd47ced234d101a6df59759a8149c5",
+   "tsha": "72bcc841e62b6e971952d7f2d2d0d5848163137390fac46a04e1002e57cb813b",
+   "page": "https://commons.wikimedia.org/?curid=124376039"
+  },
+  {
+   "id": "desert80570743",
+   "cat": "desert",
+   "title": "אדוות חול, נמיביה",
+   "by": "צילום: Daniel Kraft · CC BY-SA 3.0",
+   "sha": "b303cca36ce98a700d4daceea4f3da032c458bf7a0450c0cea2f99e0f7bd7ade",
+   "tsha": "bd85d3438dd64f023518a6dd9fc1a16bd11c58db08037544eb74c4ba1aa47933",
+   "page": "https://commons.wikimedia.org/?curid=80570743"
+  },
+  {
+   "id": "space25779957",
+   "cat": "space",
+   "title": "הנילוס, סיני וים המלח מהחלל",
+   "by": "צילום: Expedition 35 Crew Image courtesy of the NASA Johnson Space · Public domain",
+   "sha": "baa3cebf7ef5bcdede4c4192a55090216db3beb55f7c815f2ccdb2696932dd54",
+   "tsha": "62c17da0a920936491ff048640d3fbaf95b3ecc9dd0f6be2d364bc10c4aa049b",
+   "page": "https://commons.wikimedia.org/?curid=25779957"
+  },
+  {
+   "id": "city29153071",
+   "cat": "city",
+   "title": "הונג קונג מלמעלה",
+   "by": "צילום: Diego Delso · CC BY-SA 3.0",
+   "sha": "b2a7cd5ba445ebc6d4cbe376e1f9d592eca17056b1a053f190624f7c1d97c237",
+   "tsha": "756b14daa3eea7b94bd9fb0df6332e4eadcc73e1ae03dfc311292f79e563e35c",
+   "page": "https://commons.wikimedia.org/?curid=29153071"
+  },
+  {
+   "id": "animals91223036",
+   "cat": "animals",
+   "title": "שלדג צולל",
+   "by": "צילום: Luca Casale · CC BY-SA 4.0",
+   "sha": "d848004659a3379a9a4d70a366be24e8edf09a450820b3d50e7c2a745275abb1",
+   "tsha": "37cdd131867da0db5b51f7e578717ca1c925343947069b550079a47da49e43d9",
+   "page": "https://commons.wikimedia.org/?curid=91223036"
+  },
+  {
+   "id": "flowers26653016",
+   "cat": "flowers",
+   "title": "אירוס יפני",
+   "by": "צילום: Laitche · CC BY-SA 3.0",
+   "sha": "e806d24f45b2650520cd47ac31d7d56a50d2e94d3c368131da7e72975321bcfa",
+   "tsha": "a0b0ed0ebd43154fd063c7d319729eb89f53165e4d065a44124b86e1928151ff",
+   "page": "https://commons.wikimedia.org/?curid=26653016"
+  },
+  {
+   "id": "architecture28097766",
+   "cat": "architecture",
+   "title": "מדרגות ספירליות, צ׳כיה",
+   "by": "צילום: Brad Hammonds · CC BY 2.0",
+   "sha": "638691fb9e3b8a5822c3613b133dbe4e5bc7c9e57e82d9569b933af8de7d75b2",
+   "tsha": "2a8546b4699c3701f69c7e95783b5a52b9c24f37770d0508f81a44cf35f6f9a9",
+   "page": "https://commons.wikimedia.org/?curid=28097766"
+  },
+  {
+   "id": "israel43538655",
+   "cat": "israel",
+   "title": "שקיעה באום אל-פחם",
+   "by": "צילום: Moataz Egbaria · CC BY-SA 3.0",
+   "sha": "b193ec735cb45e6603d4e562c96b2bec2ddcc5ecd5b58ade2df448196f2d5a19",
+   "tsha": "ba6023c9ca550dda25252b5770131942857baec2c25acd3f88e9ec4744d786d4",
+   "page": "https://commons.wikimedia.org/?curid=43538655"
+  },
+  {
+   "id": "japan85860113",
+   "cat": "japan",
+   "title": "יער הקימונו, קיוטו",
+   "by": "צילום: Yasumichi Morita · CC BY-SA 4.0",
+   "sha": "12e314c8d98ecdcc97082381a0d5656f96fc44df5a43b9e1a961e88fa50c0bf7",
+   "tsha": "f2f133c02db53554db60675881d72c025ff31d3a84e32693d2e80f930a398c96",
+   "page": "https://commons.wikimedia.org/?curid=85860113"
+  },
+  {
+   "id": "sky132419635",
+   "cat": "sky",
+   "title": "מעל העננים, הרי הרהן",
+   "by": "צילום: Jörg Braukmann · CC BY-SA 4.0",
+   "sha": "3357cd0cbb3cf0d138658a2322de2c7d84c22ce8b520743bb9b65e5b7f328794",
+   "tsha": "9433c536afc00d1c9c4e17901cffeea083a71d902a06a00dae09fbff2f2d4951",
+   "page": "https://commons.wikimedia.org/?curid=132419635"
+  },
+  {
+   "id": "underwater106071098",
+   "cat": "underwater",
+   "title": "מדוזת ירח",
+   "by": "צילום: W.carter · CC BY-SA 4.0",
+   "sha": "9df53e6181ddd7e0f1dcb55a1f580afdbccd71f6ba47babcc782c25d93c95e85",
+   "tsha": "e821d18d8f4e658e90bd855f5ab13dc83726b8cbcfbd1d7172e5d73dcfcdd278",
+   "page": "https://commons.wikimedia.org/?curid=106071098"
+  },
+  {
+   "id": "sea123617998",
+   "cat": "sea",
+   "title": "מגדלור בקשקאיש, פורטוגל",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "c5f052b5bbe3738d81e7b03e62440cc9cdc2ee4f508e3ddf917898f7b226a980",
+   "tsha": "3d0e27933f7e8cc133f59f52ad88c32e65ad3edae87d5c590df99854c5421a7b",
+   "page": "https://commons.wikimedia.org/?curid=123617998"
+  },
+  {
+   "id": "mountains91820404",
+   "cat": "mountains",
+   "title": "אגם מונטריון, צרפת",
+   "by": "צילום: Krzysztof Golik · CC BY-SA 4.0",
+   "sha": "b1f774909abc6269d9ad9850b38b1c5023072250462c6454c6fe137ea69f48ea",
+   "tsha": "9aeeb622c43f5948d3b34bf7a53dadb77267be1dd19228d7daa3bef3b5af98bb",
+   "page": "https://commons.wikimedia.org/?curid=91820404"
+  },
+  {
+   "id": "forest185204293",
+   "cat": "forest",
+   "title": "השתקפות באגם טאמל, סקוטלנד",
+   "by": "צילום: Eric Kilby · CC BY-SA 4.0",
+   "sha": "8f4b2679381aabb835bb0c891e6992260e2752c1cf242aa6264f49a62eaf2057",
+   "tsha": "fcce8ad91d98af062067e03868365661f5c723d49af17a38e6dd9e8fc4081e4c",
+   "page": "https://commons.wikimedia.org/?curid=185204293"
+  },
+  {
+   "id": "desert8632484",
+   "cat": "desert",
+   "title": "ואדי רם, ירדן",
+   "by": "צילום: Berthold Werner · CC BY-SA 3.0",
+   "sha": "9243a10bf2eac99d3d8fe959e3e5f5e5991b7b9f7b1c99d4bf2b447f8f442764",
+   "tsha": "92a65bb7dcf937e79b166e1874b64edc36d3234380f8cce919037309ebcc8e73",
+   "page": "https://commons.wikimedia.org/?curid=8632484"
+  },
+  {
+   "id": "space3603786",
+   "cat": "space",
+   "title": "שתי גלקסיות נפגשות",
+   "by": "צילום: NASA/ESA and The Hubble Heritage Team · Public domain",
+   "sha": "9580337e9a2005c3fe33e90e1d61f2e4d1018db4d40527d08222fd4b603f2a97",
+   "tsha": "c931d57b43bddbfbc352eb7643158308e19c097020f03a084cc82846d5ca7c69",
+   "page": "https://commons.wikimedia.org/?curid=3603786"
+  },
+  {
+   "id": "city123331161",
+   "cat": "city",
+   "title": "הבית הרוקד, פראג",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "4333a1321d355fcecee7e565e235ccb60a806f90c3bc7ab337919df4923d85c8",
+   "tsha": "90c4bff8e834b415d030fa6406ce8ce4e638e0d59378424dc088eac5757c1ac2",
+   "page": "https://commons.wikimedia.org/?curid=123331161"
+  },
+  {
+   "id": "animals167722957",
+   "cat": "animals",
+   "title": "אייל אדום בסתיו",
+   "by": "צילום: Julian Herzog · CC BY 4.0",
+   "sha": "563ca3259afc645b74990341a00d4e95b5036e2596d3a3178fb40c9520c1dc64",
+   "tsha": "0edd8056b68acb373e809c340f9a8f9233de38d5ab84de6db1023f981b746d43",
+   "page": "https://commons.wikimedia.org/?curid=167722957"
+  },
+  {
+   "id": "flowers71891149",
+   "cat": "flowers",
+   "title": "שדה חמניות, ספרד",
+   "by": "צילום: Basotxerri · CC BY-SA 4.0",
+   "sha": "56b89e9ad13e2af768a6b22581346863d86916e266a1b200b00201076988b8ba",
+   "tsha": "8cee767ed65d7d654dc3c23fd68462bc18033fbdf7d623bf251539ead84b411f",
+   "page": "https://commons.wikimedia.org/?curid=71891149"
+  },
+  {
+   "id": "architecture82829993",
+   "cat": "architecture",
+   "title": "ציורי קיר, איספהאן",
+   "by": "צילום: Amir Pashaei · CC BY-SA 4.0",
+   "sha": "f154e479cf6cfa5ef2d5cb0ad1acf3bdb89d316ff8d76b1cb4158b8ce903afb6",
+   "tsha": "a1e4d886f6e447cfcf62bf0cba2e0afa32f86d503fbde812d17140521911d02b",
+   "page": "https://commons.wikimedia.org/?curid=82829993"
+  },
+  {
+   "id": "israel52623597",
+   "cat": "israel",
+   "title": "נמל יפו מהאוויר",
+   "by": "צילום: Godot13 · CC BY-SA 4.0",
+   "sha": "747d898572dc42c7f32973cd54025b4cfe2daed0248f773e3ffb4e3118419c17",
+   "tsha": "d784b9440a88b4b18ee7ec20c4fe1cc0de8c198e39bebf03a7fb79018ee18d98",
+   "page": "https://commons.wikimedia.org/?curid=52623597"
+  },
+  {
+   "id": "japan53593907",
+   "cat": "japan",
+   "title": "מקדש קיומיזו בסתיו",
+   "by": "צילום: Martin Falbisoner · CC BY-SA 4.0",
+   "sha": "62f83004a2497da0de2f68cce137b2bab13954048f9b987f219b03a96bdcefe5",
+   "tsha": "e1fc313a232692fe44be462f202d60dad6c69c75cc7d05daee9e93d880604c0c",
+   "page": "https://commons.wikimedia.org/?curid=53593907"
+  },
+  {
+   "id": "sky147259902",
+   "cat": "sky",
+   "title": "סלעים בזריחה, פורטוגל",
+   "by": "צילום: Jules Verne Times Two · CC BY-SA 4.0",
+   "sha": "f52732433b9012dd252ab6f4d09ffbe63e719c28212c8373510cc6c5c713f1cf",
+   "tsha": "f97747031ff18af6292813e843fa50e6c280a852276797be1b86c8876f3fb2fe",
+   "page": "https://commons.wikimedia.org/?curid=147259902"
+  },
+  {
+   "id": "underwater80379553",
+   "cat": "underwater",
+   "title": "מדוזת רעמת האריה",
+   "by": "צילום: W.carter · CC0",
+   "sha": "3d91243e210f7f804e4fc7692d9303f1109852f84b9077175ef92a2d105c7dd8",
+   "tsha": "3211de67452987ce7cd05bfc52ec16de0f3047562e69d87272e54856f44021e7",
+   "page": "https://commons.wikimedia.org/?curid=80379553"
+  },
+  {
+   "id": "sea198492688",
+   "cat": "sea",
+   "title": "צוקי חוף היורה, אנגליה",
+   "by": "צילום: Jorge Franganillo · CC BY 4.0",
+   "sha": "42e38750cd9fafa0b07f718195567cb8c621b9491e926e6925972e5bd5bf5e08",
+   "tsha": "0ae8f569a32c14c9c1962a10302b3ef04ea324db63a9f4823449652a232b9589",
+   "page": "https://commons.wikimedia.org/?curid=198492688"
+  },
+  {
+   "id": "mountains152667398",
+   "cat": "mountains",
+   "title": "טירת הוכאוסטרוויץ, אוסטריה",
+   "by": "צילום: Uoaei1 · CC BY-SA 4.0",
+   "sha": "3ac6063cce496ceea8826faa602ae3057be41d414f2047cb202a7646141a424c",
+   "tsha": "12c592ff172d69caf4e516806a90bb1846cdd03a6f8ed1db9e6ff4301802b5e0",
+   "page": "https://commons.wikimedia.org/?curid=152667398"
+  },
+  {
+   "id": "forest178802078",
+   "cat": "forest",
+   "title": "יער הפנאל בערפל, מדיירה",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "c6f8d7f3a8c00868e77fc38ba346e321901745e44e44eed5aaa364a92267e5e9",
+   "tsha": "d5635e2cb735abebab8d1805783c8bfc0120be236646f8ce2aa4838c08e40de7",
+   "page": "https://commons.wikimedia.org/?curid=178802078"
+  },
+  {
+   "id": "desert75993951",
+   "cat": "desert",
+   "title": "צללים בדיונות, נמיביה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "8cacb524f6b3ecdc9732a1799d3b0da721f731585b0164eabc9a252ea545daba",
+   "tsha": "9b85e0eebb49a8fb840def6e99424adad74f44311e0c5ffd87dbbd7f2add93a1",
+   "page": "https://commons.wikimedia.org/?curid=75993951"
+  },
+  {
+   "id": "space18910113",
+   "cat": "space",
+   "title": "גלקסיה NGC 2683",
+   "by": "צילום: NASA · Public domain",
+   "sha": "93ae6e8bccc814bc8569bfd8c2eb0bc84f869a328884e7f4993404c39417b910",
+   "tsha": "318daafda950e4724f77aadca970d6819c5c7ac0427a794e94f4cb8ffacccf63",
+   "page": "https://commons.wikimedia.org/?curid=18910113"
+  },
+  {
+   "id": "city93060346",
+   "cat": "city",
+   "title": "קנרי וורף, לונדון",
+   "by": "צילום: King of Hearts · CC BY-SA 4.0",
+   "sha": "c822d517f8297dd58ed64b69cb9708467c6b4c84023180e9963fe9cd6b15a583",
+   "tsha": "fa916dcd51e4121c2cbd847934633663ac3185a12f52c0d2c313ce15c6c80721",
+   "page": "https://commons.wikimedia.org/?curid=93060346"
+  },
+  {
+   "id": "animals121086546",
+   "cat": "animals",
+   "title": "אריה בעשב, סרנגטי",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "92655cdbd44b0d9f13264db63844722762cec25eefc5c390633c78da17f3de52",
+   "tsha": "b4d26da9de4d66919d82a8c669954774b847c0da567bc3e455531672879ff7b5",
+   "page": "https://commons.wikimedia.org/?curid=121086546"
+  },
+  {
+   "id": "flowers40724485",
+   "cat": "flowers",
+   "title": "פולסטילה סגולה",
+   "by": "צילום: Bernard DUPONT · CC BY-SA 2.0",
+   "sha": "7bff22468e8817fc3c067a6a4a3cbd04bb613850f44df661e6c27946d036ef1c",
+   "tsha": "76acce41ff7e4dbb514b766aeefdf54e2a895e7fc1f5a6813a3542fbfc5a1eb5",
+   "page": "https://commons.wikimedia.org/?curid=40724485"
+  },
+  {
+   "id": "architecture52077422",
+   "cat": "architecture",
+   "title": "אור צבעוני, שיראז",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "100ab2f92af1ebff65cb355c8820d348911e65a59631678da644aefc64060f00",
+   "tsha": "1a7cbdb4c1ab85649047b3a88f17392746a0daf2c966c87aacc3f3eb5b25ad8c",
+   "page": "https://commons.wikimedia.org/?curid=52077422"
+  },
+  {
+   "id": "israel35078582",
+   "cat": "israel",
+   "title": "שיירת גמלים, בקעת הירדן",
+   "by": "צילום: Ishai Parasol · CC BY-SA 2.0",
+   "sha": "160db36203da3e957f2afdc36cb6808474040e002b5d531234d06d63f224aa4d",
+   "tsha": "c2eeb4c27e98a74d2499690e45c8537c816acc8c6697796a01f0804b863ba693",
+   "page": "https://commons.wikimedia.org/?curid=35078582"
+  },
+  {
+   "id": "japan83299425",
+   "cat": "japan",
+   "title": "גשר טוגטסו, קיוטו",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "e544cc30f91ce62310f0bf1deba9232259d6718d22c4eeacb1c957d49b890b01",
+   "tsha": "13ca15b82f422ed17b61097f8c08b6d0da9ea4d5a9ecc9ac04675c04699e62af",
+   "page": "https://commons.wikimedia.org/?curid=83299425"
+  },
+  {
+   "id": "sky75113475",
+   "cat": "sky",
+   "title": "מפרשית בשקיעה, צרפת",
+   "by": "צילום: Christian Ferrer · CC BY 4.0",
+   "sha": "78ede6fadaae46ce3d9751756a756b386e7394a74064601fd7b5ad019e785957",
+   "tsha": "eebaafac0891d0ab6450d9009cd994f1f7d35871abd5e2bec510484ad899ad03",
+   "page": "https://commons.wikimedia.org/?curid=75113475"
+  },
+  {
+   "id": "underwater193322233",
+   "cat": "underwater",
+   "title": "דג פרפר",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "95caa6717a9fce4f65bd9c5311e0de88e12a53eecc0d7f8e27aff98a644ecad3",
+   "tsha": "e074976b97de941f01b43794285147817e254e32dcb963d6f46d1bc770e94301",
+   "page": "https://commons.wikimedia.org/?curid=193322233"
+  },
+  {
+   "id": "sea122802606",
+   "cat": "sea",
+   "title": "מגדלור בסלבדור, ברזיל",
+   "by": "צילום: Paul R. Burley · CC BY-SA 4.0",
+   "sha": "944b96beed8b7ef3506ba8d1ecb43dcff2ac788a4ebebfb492905e932e3ba869",
+   "tsha": "6a4216ee70206f054429ec8b3c9c7d406e3254e0f83907bd2c59ce02b2060419",
+   "page": "https://commons.wikimedia.org/?curid=122802606"
+  },
+  {
+   "id": "mountains146626997",
+   "cat": "mountains",
+   "title": "הר זנב הדג, נפאל",
+   "by": "צילום: Bijay Chaurasia · CC BY-SA 4.0",
+   "sha": "9dc11de66ffb2f739a320bbc5ae5afc34c1156de884c4a24a5ae1723e4449d20",
+   "tsha": "c1283704804c5c75f2ae639f2d92d74998759cace1c7fd4a7638f17014f8e5da",
+   "page": "https://commons.wikimedia.org/?curid=146626997"
+  },
+  {
+   "id": "forest167481416",
+   "cat": "forest",
+   "title": "מפל במונאר, הודו",
+   "by": "צילום: Rainer Halama · CC BY-SA 4.0",
+   "sha": "9aa543d16a00da91fd46d7854282bcd01e1cac0a03859a7e42485c3e391934d0",
+   "tsha": "0a62ce5d2fe8f713f12331268ffd988523cf3d15acdd3fcfa2e52336696158e8",
+   "page": "https://commons.wikimedia.org/?curid=167481416"
+  },
+  {
+   "id": "desert75993893",
+   "cat": "desert",
+   "title": "דיונה ענקית, נמיביה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "64fb147bba2f6e5bdf09b1259644e59c3966f0174357146d1f92898209bf22e0",
+   "tsha": "dfdfccef9dad665a7edb3679d1a1b36251f4509d95d5e85c16c8d81e817a0fd2",
+   "page": "https://commons.wikimedia.org/?curid=75993893"
+  },
+  {
+   "id": "space122383",
+   "cat": "space",
+   "title": "גלקסיית הסומבררו",
+   "by": "צילום: NASA/ESA and The Hubble Heritage Team · Public domain",
+   "sha": "8e7c0e7796f697e8a187645313d1e6c28be454f757855e6564addb04be595e53",
+   "tsha": "0ff03c3fdb475d7a9c866076f49300870814a15ce3079b219d20fd1f0323ee8b",
+   "page": "https://commons.wikimedia.org/?curid=122383"
+  },
+  {
+   "id": "city147065481",
+   "cat": "city",
+   "title": "שער הניצחון, פריז",
+   "by": "צילום: Wilfredo Rodríguez · CC0",
+   "sha": "ebf680b8eddbedccd2b49dc2793b186114bb4a4b997cd0ddad102baf45f17472",
+   "tsha": "ad646a8a2c3a59bc94bffb7dfec5af6dea5a0da0f344dd9563f1cf30a1e5e16e",
+   "page": "https://commons.wikimedia.org/?curid=147065481"
+  },
+  {
+   "id": "animals79860258",
+   "cat": "animals",
+   "title": "שלדג על ענף",
+   "by": "צילום: Frank-2.0 · CC0",
+   "sha": "263164a5c631f42d7a6bf963c35f01b0e2579e56dbc2dced0b6d79e532666820",
+   "tsha": "6ba7d3daf9c82566f0ca61d164f11fa2ee99b6fb467df77061d821fab494421e",
+   "page": "https://commons.wikimedia.org/?curid=79860258"
+  },
+  {
+   "id": "flowers6319538",
+   "cat": "flowers",
+   "title": "כרכומים סגולים",
+   "by": "צילום: Thomas Wolf · CC BY-SA 3.0",
+   "sha": "5fc8a13fd1e832404191267cf9708fe85cb525655056a059e26e66e03a947173",
+   "tsha": "57fe0ce1c2bbfa2ea4a5914efd99ea5b928d2c3eec9cc7452b9b9c5d113b0708",
+   "page": "https://commons.wikimedia.org/?curid=6319538"
+  },
+  {
+   "id": "architecture147322829",
+   "cat": "architecture",
+   "title": "הספרייה הבארוקית, פראג",
+   "by": "צילום: Václav Jiroušek · CC BY-SA 4.0",
+   "sha": "cc7edce243fb7c4755877517e6f48592eb209a75dc4f72bed547a793418ff6cb",
+   "tsha": "9515ecb410097cf06fceeb61729ac2b82e66c383b6b73010b5269a9a6193b943",
+   "page": "https://commons.wikimedia.org/?curid=147322829"
+  },
+  {
+   "id": "israel30666560",
+   "cat": "israel",
+   "title": "אירוס הנגב",
+   "by": "צילום: Gideon Pisanty · CC BY 3.0",
+   "sha": "badbed88ea93a6f0f1ebfffc5c22c065fd62196fec08059b66ab297faeca1424",
+   "tsha": "f3d1bf8129f335d24b7d77d9cbb03c3d062d2fb9c98ebcf347fd4fd26d8bc646",
+   "page": "https://commons.wikimedia.org/?curid=30666560"
+  },
+  {
+   "id": "japan53567598",
+   "cat": "japan",
+   "title": "חפיר טירת אוסקה",
+   "by": "צילום: Martin Falbisoner · CC BY-SA 4.0",
+   "sha": "75c5a227bc88cb74b54a67249b1cb09706f0e1eb1fc37f70dd41775b8182f7c1",
+   "tsha": "3df72cd77d2bba0768641278a8f8f210834421613aca3ee1aa935cf674127c01",
+   "page": "https://commons.wikimedia.org/?curid=53567598"
+  },
+  {
+   "id": "sky27975309",
+   "cat": "sky",
+   "title": "מגדל ים בשקיעה, קורסיקה",
+   "by": "צילום: Myrabella · CC BY-SA 3.0",
+   "sha": "c7fe9df70b27fa6030c66e3a2927950879a6ca31e744907766d86f4af4792b46",
+   "tsha": "3d8da5937043b0dc6ad653c042495fad65d79597afd62adc3b2a749e661cbe02",
+   "page": "https://commons.wikimedia.org/?curid=27975309"
+  },
+  {
+   "id": "underwater108259668",
+   "cat": "underwater",
+   "title": "כריש כחול, האיים האזוריים",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "a4331740d6aeddd15199a01552264a9950ec0044f180bff513aa387f56fe45fe",
+   "tsha": "36a704f502ebd57b2139c385c76b87c8524e8853f3d0e9a32b6cbca7015e54bd",
+   "page": "https://commons.wikimedia.org/?curid=108259668"
+  },
+  {
+   "id": "sea195385809",
+   "cat": "sea",
+   "title": "מגדלור גודרווי, קורנוול",
+   "by": "צילום: ArildV · CC BY-SA 4.0",
+   "sha": "a548059e63ee7ac2aaa79e9272d5957b07671e794368054cab9841de20766bc6",
+   "tsha": "96dc265f69853ebc5f890716d8b3179e5ddbaa30a4da715858095856758416da",
+   "page": "https://commons.wikimedia.org/?curid=195385809"
+  },
+  {
+   "id": "mountains180635027",
+   "cat": "mountains",
+   "title": "הר שאסטה, קליפורניה",
+   "by": "צילום: Janusz Sobolewski · CC BY 2.0",
+   "sha": "2f37f831289bf37d99946a8b7932608ab62114f68ed4b739c718c95acd611b9f",
+   "tsha": "f1bd1ec7965a0c7c93250e1b199d8cce0d56eec419d2664912108df21560f8b2",
+   "page": "https://commons.wikimedia.org/?curid=180635027"
+  },
+  {
+   "id": "forest179029983",
+   "cat": "forest",
+   "title": "עץ עתיק, מדיירה",
+   "by": "צילום: Dietmar Rabich · CC BY-SA 4.0",
+   "sha": "d7fc64961047380f66a6b6a809f0f2b41e89c694022da246d67c29474e0e1197",
+   "tsha": "37bc7c6179154647378663b5e1ff804ad9ee5085c07dba8773348ef1aeb32998",
+   "page": "https://commons.wikimedia.org/?curid=179029983"
+  },
+  {
+   "id": "desert42151596",
+   "cat": "desert",
+   "title": "חולות האהגר, אלג׳יריה",
+   "by": "צילום: Hamza-sia Derivative work including rotation, conv · CC BY-SA 3.0",
+   "sha": "ba5a0ae1123b3cfc3e4048ec44b57c9a32d100055a5cdfcb6fac8572a4611447",
+   "tsha": "8ae97cc0df9ce0863c1f71229586e8f6e8fad46ac0dcf8a5bcd32561619beef5",
+   "page": "https://commons.wikimedia.org/?curid=42151596"
+  },
+  {
+   "id": "space119211",
+   "cat": "space",
+   "title": "גלקסיה ספירלית NGC 1300",
+   "by": "צילום: NASA, ESA, and The Hubble Heritage Team STScI/AURA) · Public domain",
+   "sha": "083342e84a0f393c2e38af99631a40f253549a89231760fa2c71d346b73800de",
+   "tsha": "1ed5e494757425b94ab61c37c325371fc122339fa5d3f43bd2a245818f87c4c1",
+   "page": "https://commons.wikimedia.org/?curid=119211"
+  },
+  {
+   "id": "city66185487",
+   "cat": "city",
+   "title": "ירח מלא מעל לונדון",
+   "by": "צילום: Colin · CC BY-SA 4.0",
+   "sha": "24fa89e34f6b8e8025e2e395c3d2204f285c50e380a1049c0f9ef3a0448174d8",
+   "tsha": "73a94de24451cf84a777d82ae27ad37a7ff0ee2d2c76e529d48abb8c26c4011e",
+   "page": "https://commons.wikimedia.org/?curid=66185487"
+  },
+  {
+   "id": "animals155084146",
+   "cat": "animals",
+   "title": "זוג פלמינגו",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "c4108bb2c0bce7e726082c3abe3adee5c5d174d6638fb703f488038596996bf6",
+   "tsha": "dba6e8cac6d7c6508cd77b1a5043115f7eba86879a752272cc40d01ccb41910f",
+   "page": "https://commons.wikimedia.org/?curid=155084146"
+  },
+  {
+   "id": "flowers69116655",
+   "cat": "flowers",
+   "title": "חמנייה",
+   "by": "צילום: Johann Jaritz · CC BY-SA 4.0",
+   "sha": "aebf5ff7faa23c5ce76fcfdc09bb8491698f34e5fb1af076233f397c2ec05cc4",
+   "tsha": "b977005eac6ba7467280d498e70cda409cce234e1c67fb0235843c55ac7b378b",
+   "page": "https://commons.wikimedia.org/?curid=69116655"
+  },
+  {
+   "id": "architecture82829904",
+   "cat": "architecture",
+   "title": "תקרת ארמון עלי קאפו, איספהאן",
+   "by": "צילום: Amirpashaei · CC BY-SA 4.0",
+   "sha": "b6be1cf6a93e5af1524e7be95e7773cabf3939aa51d9057df150acdf058b7e5e",
+   "tsha": "a5b487ce6f93de46d6d916f65669df245705280e7f667f6faafd4d86bc0a3129",
+   "page": "https://commons.wikimedia.org/?curid=82829904"
+  },
+  {
+   "id": "israel28600288",
+   "cat": "israel",
+   "title": "הר הזיתים בשקיעה",
+   "by": "צילום: Godot13 · CC BY-SA 4.0",
+   "sha": "986e2e1b2a3fbc31022770819f602e459de5d42408febe2530f428abedb18299",
+   "tsha": "a9fec79d21e6b9aa6e49e294f93abe21fdc5025b54dc597f38a99fe40e75fd73",
+   "page": "https://commons.wikimedia.org/?curid=28600288"
+  },
+  {
+   "id": "japan83047725",
+   "cat": "japan",
+   "title": "מגדל יאסקה, קיוטו",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "8964d525569412ba254242e37c05ce49623bb04aed28f2ca36708753b5a1f9ae",
+   "tsha": "4184f802008de1305f12d1a9377411c0a5b28c41f61274aa58c829a8cd65bd33",
+   "page": "https://commons.wikimedia.org/?curid=83047725"
+  },
+  {
+   "id": "sky152429833",
+   "cat": "sky",
+   "title": "ריו מעל העננים",
+   "by": "צילום: Donatas Dabravolskas · CC BY-SA 4.0",
+   "sha": "e409f39bd25196da183b45b87f3f4badb154a8c5c1fc3691450e3f425f267bcb",
+   "tsha": "be954d01d71ed41c2592ceaa12946929740815d5c0300e9325485dbcb49dcfe0",
+   "page": "https://commons.wikimedia.org/?curid=152429833"
+  },
+  {
+   "id": "underwater80379563",
+   "cat": "underwater",
+   "title": "מדוזה במעמקים",
+   "by": "צילום: W.carter · CC0",
+   "sha": "131c35bbf8a98078df3d4a37ef0ac89f0773f6eddd90fd33b6ab544c3c8ba68c",
+   "tsha": "1514d7c785fd4c4956d81bb6649ee59c6e6cd2011a47bb4087ee2a7d59b074bb",
+   "page": "https://commons.wikimedia.org/?curid=80379563"
+  },
+  {
+   "id": "mountains92114205",
+   "cat": "mountains",
+   "title": "גבעות בערפל, ניו זילנד",
+   "by": "צילום: Michal Klajban · CC BY-SA 4.0",
+   "sha": "3d6e0ace63da4d3b934f33b48c35a9bf6b116e4970d3f641e21518823c813af3",
+   "tsha": "8693893491c6c05d31337c78ac318af939729738ae1f601315d45db09694d835",
+   "page": "https://commons.wikimedia.org/?curid=92114205"
+  },
+  {
+   "id": "forest124260593",
+   "cat": "forest",
+   "title": "נחל אלפיני, שווייץ",
+   "by": "צילום: Dominicus Johannes Bergsma · CC BY-SA 4.0",
+   "sha": "0764f2c465c3a8cc8e7f39c4254f6db7c44cd89d7f43f420a3b5854763339e11",
+   "tsha": "3f7e2cdf3e4b1a7a4eec1042491cadaa6f4c0a2a46b69a49f987fea1c5fdb505",
+   "page": "https://commons.wikimedia.org/?curid=124260593"
+  },
+  {
+   "id": "desert75993859",
+   "cat": "desert",
+   "title": "עץ וחול, נמיביה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "68aa6c36e02387662d753c16a7f5a6c7a00058616b3c9c1d4874997ba44bd712",
+   "tsha": "af46a09a0a226665cb6d0a94624e99699340d07dc8c2da5492a74762ec365586",
+   "page": "https://commons.wikimedia.org/?curid=75993859"
+  },
+  {
+   "id": "space3863746",
+   "cat": "space",
+   "title": "גלקסיית המערבולת",
+   "by": "צילום: NASA and European Space Agency · Public domain",
+   "sha": "9e76e3a012ec191eb2be668e9bfdf12c93d743073a7a19c4dd868a447dd42f4b",
+   "tsha": "7995cd2fa4d03825df97e1473c3930008bcb3fd3fd036e9e6e37fd65c667fc17",
+   "page": "https://commons.wikimedia.org/?curid=3863746"
+  },
+  {
+   "id": "animals151039020",
+   "cat": "animals",
+   "title": "אריה נח על עץ, טנזניה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "da0a11183a4c3d2955c7d70f7825fea491ade9ccc1ada771f6de2497e60f28f2",
+   "tsha": "626645239613636b8e32d2750e5ed83dcab1700d50cea38aae0b1cddf44de488",
+   "page": "https://commons.wikimedia.org/?curid=151039020"
+  },
+  {
+   "id": "flowers155287167",
+   "cat": "flowers",
+   "title": "שדה פרגים, קוריאה",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "d1e4cf49b54e1c823b997d4948f455e15f68d086608c54a9c1ff016c70109c52",
+   "tsha": "644d8aa8a439cd1db3ece80654eb560d321ea00ca09781edea12d66499820036",
+   "page": "https://commons.wikimedia.org/?curid=155287167"
+  },
+  {
+   "id": "architecture174767783",
+   "cat": "architecture",
+   "title": "ספריית מלטסטה, צ׳זנה",
+   "by": "צילום: Terragio67 · CC BY-SA 4.0",
+   "sha": "59f163a88a72f2c83af73888bf204f68d9e11adf7b08941beab91ec03b178671",
+   "tsha": "5ffd6b9b81efddb5d90a0f29adc1181e0c147484ee85e18f1b9d70114ee75041",
+   "page": "https://commons.wikimedia.org/?curid=174767783"
+  },
+  {
+   "id": "israel36272773",
+   "cat": "israel",
+   "title": "בוגנוויליה, תל אביב-יפו",
+   "by": "צילום: Ruby1619 · CC BY-SA 3.0",
+   "sha": "d166c5059926aab87ee219e15cf2c3434a2d6e9566c0caf0c3586e40e7f03baf",
+   "tsha": "752e9e1a59ab119c7c2465e6e3d17b3556d6fde7fafef6b3c82ad16154cdc08c",
+   "page": "https://commons.wikimedia.org/?curid=36272773"
+  },
+  {
+   "id": "japan80646937",
+   "cat": "japan",
+   "title": "מקדש הזהב, קיוטו",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "c5ffa3308b9f7a68198e79c5f24281a60ca989e48c85d27150ab7afcd3a2535b",
+   "tsha": "0e3c451aeac478913052deede3a69d389ee464a0d5ee90b324892c4f4a0fec35",
+   "page": "https://commons.wikimedia.org/?curid=80646937"
+  },
+  {
+   "id": "sky201811187",
+   "cat": "sky",
+   "title": "טורבינות רוח, הולנד",
+   "by": "צילום: Denkrahm · CC BY 4.0",
+   "sha": "7965f0c929dedf32d6e2e0560a33ce7644b2563cf336af98f34499fd64363593",
+   "tsha": "4a89f8f52f1e8b86b57276a0ce0775b45b2d7edcb62738e63629397da86a8bb9",
+   "page": "https://commons.wikimedia.org/?curid=201811187"
+  },
+  {
+   "id": "underwater193313789",
+   "cat": "underwater",
+   "title": "דג נץ באלמוגים",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "4bfbfb315a02c9018f0413fa5e6402f4f48a0d249ee5b64ec5f0806a6b329415",
+   "tsha": "00ae950c99d12e4b750df978a0a1f634442f735bb2b83b5b5b010fd4adee8d7f",
+   "page": "https://commons.wikimedia.org/?curid=193313789"
+  },
+  {
+   "id": "forest198929078",
+   "cat": "forest",
+   "title": "גשר השד, גרמניה",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "eb9492f1a223c3d31b2a7f0d9e4d32dee7bb82fe6329052d1444032e52752b6a",
+   "tsha": "c047dc1b2f94700529bc9d87058c47aa94331d0b14718df30e9daba0657bbb35",
+   "page": "https://commons.wikimedia.org/?curid=198929078"
+  },
+  {
+   "id": "desert23314631",
+   "cat": "desert",
+   "title": "יער עצי האשפה, נמיביה",
+   "by": "צילום: Hans Stieglitz · CC BY-SA 3.0",
+   "sha": "ce95844a4f0f1e5f70e6383723cfd3819014793805a6bde014e5e9183929c567",
+   "tsha": "1f9c012db794ddf3198b881801f62b051b0a27694c20aaf6ccfc6febaf88b162",
+   "page": "https://commons.wikimedia.org/?curid=23314631"
+  },
+  {
+   "id": "space96694813",
+   "cat": "space",
+   "title": "גלקסיה מסייה 83",
+   "by": "צילום: NASA, ESA, and the Hubble Heritage Team · Public domain",
+   "sha": "268dc7173ec51587857148400b507ae6147531411e44bd388e7e6ca873e42f59",
+   "tsha": "adb3cd973edb4cb5f202fbf5a3a46ea856a9147bc733f9439d33f097c374d1d2",
+   "page": "https://commons.wikimedia.org/?curid=96694813"
+  },
+  {
+   "id": "animals154920975",
+   "cat": "animals",
+   "title": "פלמינגו צועדים",
+   "by": "צילום: Giles Laurent · CC BY-SA 4.0",
+   "sha": "40e17c19beaef218bd00d6cfa11586495dcc826a0674db68ddfc34a657bc5c33",
+   "tsha": "09b5effefe00c355e19d75ffe913e84de3642a74c78e99de8f67ef4d07cbffa6",
+   "page": "https://commons.wikimedia.org/?curid=154920975"
+  },
+  {
+   "id": "flowers9937246",
+   "cat": "flowers",
+   "title": "פרג איסלנדי מקרוב",
+   "by": "צילום: Derek Ramsey · CC BY-SA 3.0",
+   "sha": "35d3fcd74e1b9f2f07bca7bc25d6919a8a5f22ed5bf11d6616dea5b17f85cc0b",
+   "tsha": "81ef34320540b104526ea5e4c9621880dfa3c59416d3d6cb9aefaadfcee848ec",
+   "page": "https://commons.wikimedia.org/?curid=9937246"
+  },
+  {
+   "id": "architecture52076967",
+   "cat": "architecture",
+   "title": "מרחצאות וכיל, שיראז",
+   "by": "צילום: Diego Delso · CC BY-SA 4.0",
+   "sha": "cebde5273b8a413996b9d3ee2e1586e9ba0315dd156e1a4e99a9a50850005525",
+   "tsha": "397eb985e74e10bf77b28bc52e5cc430bc5aa494bc6f7bb0246ef77f985061c1",
+   "page": "https://commons.wikimedia.org/?curid=52076967"
+  },
+  {
+   "id": "japan80558488",
+   "cat": "japan",
+   "title": "קרני שמש מעל קיוטו",
+   "by": "צילום: Basile Morin · CC BY-SA 4.0",
+   "sha": "ec66132cad3e59dddbff8d1c58ef0b4b312f1c61211daabc3b915c5ba0a2f36d",
+   "tsha": "a484cd9e00cead4b5f2a0fc2a3fcff5d7c10c4402f15285563473b9c2afc1702",
+   "page": "https://commons.wikimedia.org/?curid=80558488"
+  },
+  {
+   "id": "sky171437386",
+   "cat": "sky",
+   "title": "שער מיאג׳ימה, יפן",
+   "by": "צילום: Jakub Hałun · CC BY 4.0",
+   "sha": "4f5f2990db960ac7d8b0ba6cd3e660cd932a4d329deecf2c7e9b25f7acfa4a6e",
+   "tsha": "09d45720dfc89606a80173c86113690986109816e6c5d5f64b671500869b1ad0",
+   "page": "https://commons.wikimedia.org/?curid=171437386"
+  },
+  {
+   "id": "space9466899",
+   "cat": "space",
+   "title": "מעבורת החלל אנדוור",
+   "by": "צילום: NASA/Crew of Expedition 22 · Public domain",
+   "sha": "da21aa2d8873fe950b57e9afcf465a3be4d545d077e18fed37b2af100163803d",
+   "tsha": "05a25fd03a978e291c5b44f988a1b94d9ea3323bb2320fd12f0719d05ccc941f",
+   "page": "https://commons.wikimedia.org/?curid=9466899"
+  },
+  {
+   "id": "space46533965",
+   "cat": "space",
+   "title": "צפון הודו בלילה, מהחלל",
+   "by": "צילום: NASA · Public domain",
+   "sha": "204962e577a2cef0644398b0e1682718bf6f25e4e01f5a0f22795b3105788323",
+   "tsha": "5092493a9979b289e762b1a2fa30fe72e16d65e31b27201a15ad66d0f910387a",
+   "page": "https://commons.wikimedia.org/?curid=46533965"
+  }
+ ]
+}
